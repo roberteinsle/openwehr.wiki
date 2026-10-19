@@ -1,1 +1,42 @@
-Welcome to the openwehr wiki!
+**openwehr** – openwehr ist eine Web-App für Freiwillige Feuerwehren: ein gemeinsamer Kern (Anmeldung, Kameraden, Startseite, Benachrichtigungen, Admin-Bereich) und Module, die jede Wehr einzeln einschaltet. Die Bedienung ist für das Handy gemacht, die Anmeldung läuft ohne Passwort über einen Link per E-Mail. Oberfläche und E-Mails sind deutsch.
+
+Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für Wehrführung, Admins, Rollenträger und Mitglieder. Stand: **V.0.9.5.4**. Die Grundlage ist die [README](https://github.com/roberteinsle/openwehr#readme) im Repository; bei Abweichungen gilt sie.
+
+## Einstieg
+- [[Installation]] – Server, Coolify, Datenbank, erste Schritte, Updates und Sicherungen
+- [[Konfiguration]] – Umgebungsvariablen
+- [[Startseite und Navigation|Startseite-und-Navigation]] – Startseite, Glocke, Modulleiste, Personalakte
+- [[Anmeldung und Profil|Anmeldung-und-Profil]] – Login ohne Passwort, Profil, Feedback
+- [[Admin-Bereich]] – Kameraden, Abteilungen, Funktionen, Module, E-Mail-Texte, Logs
+- [[Sicherheit]] – Updates, Prüfungen, Lücken melden
+
+## Module im Überblick
+| Modul | Wofür | Rollen im Modul |
+|---|---|---|
+| [Fahrzeugbuchung](Fahrzeugbuchung) | Fahrzeuge (z. B. MTW, Anhänger) im gemeinsamen Kalender reservieren; bei Überschneidungen entscheidet ein Entscheider; Wachen-Monitor | Entscheider |
+| [Kleiderkammer](Kleiderkammer) | Ausgabe und Rücknahme der Bekleidung, Größen, Bestand, QR-Etiketten | Kleiderwart |
+| [Mängelmanagement](Mängelmanagement) | Mängel per QR-Code melden, bearbeiten und bis zur Erledigung verfolgen | Verantwortlicher |
+| [Schichtplan](Schichtplan) | Arbeitsdienste, Feste und Stände: Schichten gerecht verteilen oder Mitglieder selbst eintragen lassen (mit Genehmigung, Zielgruppe und Erinnerung) | Planer |
+| [Mitteilungen](Mitteilungen) | Nachrichten der Wehrführung an Abteilungen oder Funktionen, mit Anhängen und Lesebestätigung, wichtige ganz oben auf der Startseite | Redakteur |
+| [Lehrgänge & Qualifikationen](Lehrgänge-und-Qualifikationen) | Interesse an Lehrgängen des Kreises melden (fox112), Anmeldung über die Ausbildungsleitung, Lehrgangsplan, absolvierte Lehrgänge mit Nachtragen, Personalakte | Ausbildungsleiter, Wehrführung |
+| [Übungsdienstplaner](Übungsdienstplaner) | Wer welchen Übungsdienst mit welchem Thema übernimmt – nur für den Vorstand; jeder Dienst steht ohne Thema mit Ort, Kleidung und Zielgruppe im Kalender der Kameraden | – |
+| [Einsatzbericht](Einsatzbericht) | Einsätze digital erfassen und freigeben, Besatzung und Stärke, DIVERA-24/7-Anbindung, Lagemeldungen, Jahresstatistik, Jahresbericht | Einsatzleiter, Wehrführung |
+| [Kalender & Termine](Kalender-und-Termine) | Übungen, Dienste und Veranstaltungen mit Zielgruppe, Ort mit Navigation, Kleidung und Rückmeldung, Terminabfragen, Abo für den eigenen Kalender | Terminverwalter |
+| [Ausrüstungsverwaltung](Ausrüstungsverwaltung) | Geräte, Prüffristen, Ausleihe, Rückrufe und Beladeplan; Geräteinfo per QR-Code auch ohne Login (zuschaltbar) | Gerätewart |
+| [Budget & Finanzen](Budget-und-Finanzen) | Ausgaben mit Beleg und Genehmigung, Buchungen und Export; Budgets je Kostenstelle und Jahresabschluss abschaltbar | Kassenwart, Wehrführung |
+| [Verbandbuch & Vorfälle](Verbandbuch-und-Vorfälle) | Verletzungen, Unfälle und Vorfälle nach DGUV 204-021 dokumentieren, mit Unterschrift auf dem Bildschirm, verschlüsselt und mit Löschfrist | Sicherheitsbeauftragter, Wehrführung |
+| [Expositionen (Gefahrstoffe)](Expositionen) | Gefahrstoff-Expositionen nach Einsatz und Übung erfassen, für die Besatzung aus dem Einsatzbericht, verschlüsselt, 40 Jahre aufbewahrt, Meldeliste für die DGUV-ZED | Expositionsbeauftragter |
+| [Führerscheine](Führerscheine) | Führerscheinkontrolle per Foto, Klassen und Feuerwehr-Fahrberechtigung mit Fristen, wer welches Fahrzeug fahren darf | Führerscheinprüfer |
+| [Unterweisungen](Unterweisungen) | Unterweisungen und Einweisungen mit Fristen, Unterschrift auf dem Tablet, Nachweis, Qualifikations-Kürzel | Unterweisungsbeauftragter |
+| [Wartungsmanagement](Wartungsmanagement) | Prüf- und Wartungsverwaltung für die Geräte der Ausrüstungsverwaltung: Vorlagen mit Intervall und Checkliste, fällige Wartungen, unterschriebene Prüfprotokolle als PDF, Fachfirmen, Prüfer-IDs, Zeit und Kosten | Gerätewart, Prüfer |
+| [Atemschutzüberwachung](Atemschutzüberwachung) | Trupps im Einsatz mit Uhr, Drücken, Rückzugsdruck und Warnungen (FwDV 7), Registrierung per RFID, G26.3, Unterweisung und Belastungsübung der Geräteträger, Protokoll als PDF und im Einsatzbericht | Atemschutzwart, Überwacher |
+| [Fahrzeugverwaltung & Flotte](Fahrzeugverwaltung-und-Flotte) | Fahrzeugprofile mit Stammdaten und Ausstattung, Status und Verfügbarkeit, Werkstattzeiten (sperren die Fahrzeugbuchung), Fristen wie HU/SP/UVV mit Dokumentation, Einsätze und Buchungen je Fahrzeug | Fahrzeugwart |
+| [Fahrtenbuch](Fahrtenbuch) | Fahrten mit Start/Ziel, Kilometerstand und Zweck am Handy, automatisch mit Buchung und Einsatz verknüpft, Tanken und Verbrauch, Auswertung und Export für Steuer und Versicherung | Fahrtenbuchwart |
+| [Wasserkarte & Hydranten](Wasserkarte-und-Hydranten) | Alle Löschwasserquellen auf der Karte mit Status und Leistung, Mängel melden, Prüffristen, CSV-Import; im Einsatz die nächsten Quellen zur Einsatzstelle | Hydrantenwart |
+| [Objektpläne & Brandschutzunterlagen](Objektpläne-und-Brandschutzunterlagen) | Feuerwehrpläne, Objektpläne und Brandschutzunterlagen je Objekt mit Versionen; bei Alarm die Pläne der Einsatzstelle per GPS, offline verfügbar | Planverwalter |
+| [Personalverwaltung](Personalverwaltung) | Eigener Bereich für Personalverwalter (kein Admin nötig): Anschrift, Geburtsdatum, Mobilnummer zuschaltbar mit Selbstpflege, Diensthistorie, die sich selbst schreibt, mit Ereignissen und Nachweisen, anrechenbare Dienstzeit, Ehrungen nach Dienstjahren, Dienstausweis (auch digital), Änderungswünsche der Kameraden, Dienstbeteiligung; Zugriff je Abteilung | Personalverwalter |
+| [Schlüsselverwaltung](Schlüsselverwaltung) | Schlüssel, Transponder und Karten mit dem, was sie schließen (Ort, Fahrzeug, Objekt), Ausgabe mit unterschriebener Schlüsselquittung, Rückgabefristen, Verlust, QR-Etikett | Schlüsselwart |
+
+Jedes Modul ist nach der Installation **ausgeschaltet**. Ein Admin schaltet es unter Admin → Module ein und gibt es einzelnen Kameraden oder allen frei; die Rollen vergibt er dort ebenfalls. Admins dürfen in jedem Modul alles. Die Details zu Kern und Modulen stehen unten, die Einrichtung unter [Installation](Installation).
+
+Weitere Infos: [[Über openwehr|Über-openwehr]] (Technik und Lizenz) · [Releases](https://github.com/roberteinsle/openwehr/releases) · [www.openwehr.de](https://www.openwehr.de)
