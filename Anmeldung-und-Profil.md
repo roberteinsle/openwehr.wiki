@@ -1,7 +1,7 @@
 ## Anmeldung
 
 - **Passwortloser Login per Magic Link:** E-Mail-Adresse eingeben, Link aus der Mail öffnen und auf „Anmelden“ klicken. Erst dieser Klick löst den Link ein, damit E-Mail-Scanner ihn nicht vorzeitig verbrauchen.
-- Links gelten 15 Minuten und nur einmal. Anfragen sind pro Adresse und IP begrenzt. Für unbekannte Adressen erscheint dieselbe Meldung, damit sich nicht ausprobieren lässt, wer registriert ist.
+- Links gelten 15 Minuten und nur einmal. Die Adresse wird ohne Rücksicht auf Groß-/Kleinschreibung und Leerzeichen gefunden (`Hanna@Example.com` = `hanna@example.com`). Anfragen sind pro Adresse (5 pro Stunde) und IP (20 pro Stunde) begrenzt, das Öffnen von Links auf 20 pro Minute und IP; ein Link in falschem Format ist sofort ein 404. Für unbekannte Adressen erscheint dieselbe Meldung, und sie kommt gleich schnell (der Link wird erst nach der Antwort erzeugt und verschickt), damit sich nicht ausprobieren lässt, wer registriert ist. Mit jeder Anmeldung verfallen alle anderen noch offenen Links des Kameraden (ältere Login-Links, eine Einladung).
 - Die Sitzung bleibt 90 Tage bestehen.
 - **Admin-Konten ohne Terminal:** Die Adressen aus `ADMIN_EMAILS` werden bei jedem Container-Start als aktive Admins angelegt.
 
