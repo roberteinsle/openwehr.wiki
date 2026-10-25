@@ -127,7 +127,7 @@ MAGIC_LINK_TTL_MINUTES=15
 ```
 
 - **`APP_KEY`** verschlüsselt Sitzungen und gespeicherte Schlüssel. Einmal erzeugen und **nie wieder ändern**: `echo "base64:$(openssl rand -base64 32)"`
-- **`DISPLAY_TOKEN`** ist der Schlüssel für den Wachen-Monitor ohne Login: `openssl rand -hex 24`. Leer lassen, wenn kein Monitor gebraucht wird.
+- **`DISPLAY_TOKEN`** ist der Schlüssel für den Wachen-Monitor und den Termin-Monitor ohne Login: `openssl rand -hex 24`. Leer lassen, wenn kein Monitor gebraucht wird.
 - **E-Mail:** Ohne funktionierenden Mailversand kann sich niemand anmelden – die Login-Links kommen per Mail. Am einfachsten ist ein eigenes Postfach der Wehr beim Domain-Anbieter. Für Port 587 gilt `MAIL_SCHEME=smtp`, für Port 465 `smtps`. Zum Ausprobieren ohne Versand: `MAIL_MAILER=log` (die Mails stehen dann im Log der App).
 - **`ADMIN_EMAILS`:** eine oder mehrere Adressen (mit Komma getrennt), die bei jedem Start als aktive Admins angelegt werden.
 
@@ -161,5 +161,7 @@ Zurück auf die vorige Version geht genauso über den alten Tag. Die Datenbank w
 | Datenbank | Coolify → S3-Speicher | täglich |
 | ganzer Server | UpCloud *Simple Backups* | täglich |
 | Coolify-Einstellungen | Coolify → **Settings → Backup** → S3-Speicher | täglich |
+
+Damit openwehr das Alter des letzten Backups kennt (Admin → **Analyse** → Backups), lässt man den Backup-Job nach jedem Lauf die dort angezeigte **Webhook-Adresse** aufrufen (`curl -fsS -X POST <Adresse>`, bei Fehler mit `?status=failed`) – oder bestätigt die Prüfung dort von Hand mit „Heute geprüft“. Ist das letzte gemeldete Backup älter als 26 Stunden, bekommen die Admins morgens eine Mail.
 
 Einmal im Quartal ausprobieren, ob sich ein Datenbank-Backup wirklich einspielen lässt – am besten in eine zweite, leere Instanz.
