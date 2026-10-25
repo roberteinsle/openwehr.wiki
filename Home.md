@@ -1,6 +1,6 @@
 **openwehr** – openwehr ist eine Web-App für Freiwillige Feuerwehren: ein gemeinsamer Kern (Anmeldung, Kameraden, Startseite, Benachrichtigungen, Admin-Bereich) und Module, die jede Wehr einzeln einschaltet. Die Bedienung ist für das Handy gemacht, die Anmeldung läuft ohne Passwort über einen Link per E-Mail. Oberfläche und E-Mails sind deutsch.
 
-Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für Wehrführung, Admins, Rollenträger und Mitglieder. Stand: **V.0.9.6.0**. Die Grundlage ist die [README](https://github.com/roberteinsle/openwehr#readme) im Repository; bei Abweichungen gilt sie.
+Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für Wehrführung, Admins, Rollenträger und Mitglieder. Stand: **V.0.9.6.1**. Die Grundlage ist die [README](https://github.com/roberteinsle/openwehr#readme) im Repository; bei Abweichungen gilt sie.
 
 ## Einstieg
 - [[Installation]] – Server, Coolify, Datenbank, erste Schritte, Updates und Sicherungen
@@ -26,6 +26,7 @@ Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für 
 | [Budget & Finanzen](Budget-und-Finanzen) | Ausgaben mit Beleg und Genehmigung, Buchungen und Export; Budgets je Kostenstelle und Jahresabschluss abschaltbar | Kassenwart, Wehrführung |
 | [Verbandbuch & Vorfälle](Verbandbuch-und-Vorfälle) | Verletzungen, Unfälle und Vorfälle nach DGUV 204-021 dokumentieren, mit Unterschrift auf dem Bildschirm, verschlüsselt und mit Löschfrist | Sicherheitsbeauftragter, Wehrführung |
 | [Expositionen (Gefahrstoffe)](Expositionen) | Gefahrstoff-Expositionen nach Einsatz und Übung erfassen, für die Besatzung aus dem Einsatzbericht, verschlüsselt, 40 Jahre aufbewahrt, Meldeliste für die DGUV-ZED | Expositionsbeauftragter |
+| [Gefahrstoffe](Gefahrstoffe) | Warntafel lesen: Gefahrnummern des ADR mit Bedeutung, Gefahrenmatrix (AAAA-C-EEEE) zum Antippen, GAMS; auch ohne Netz, im Einsatzbericht bei Gefahrstoff-Einsätzen | – |
 | [Führerscheine](Führerscheine) | Führerscheinkontrolle per Foto, Klassen und Feuerwehr-Fahrberechtigung mit Fristen, wer welches Fahrzeug fahren darf | Führerscheinprüfer |
 | [Unterweisungen](Unterweisungen) | Unterweisungen und Einweisungen mit Fristen, Unterschrift auf dem Tablet, Nachweis, Qualifikations-Kürzel | Unterweisungsbeauftragter |
 | [Wartungsmanagement](Wartungsmanagement) | Prüf- und Wartungsverwaltung für die Geräte der Ausrüstungsverwaltung: Vorlagen mit Intervall und Checkliste, fällige Wartungen, unterschriebene Prüfprotokolle als PDF, Fachfirmen, Prüfer-IDs, Zeit und Kosten | Gerätewart, Prüfer |

@@ -23,6 +23,7 @@
 - [[Budget & Finanzen|Budget-und-Finanzen]]
 - [[Verbandbuch & Vorfälle|Verbandbuch-und-Vorfälle]]
 - [[Expositionen (Gefahrstoffe)|Expositionen]]
+- [[Gefahrstoffe|Gefahrstoffe]]
 - [[Führerscheine|Führerscheine]]
 - [[Unterweisungen|Unterweisungen]]
 - [[Wartungsmanagement|Wartungsmanagement]]
