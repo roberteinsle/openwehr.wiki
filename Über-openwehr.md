@@ -21,7 +21,6 @@ Ideen, Wünsche und Fehler sind willkommen – am besten als [Issue auf GitHub](
 
 - **Offline im Einsatz:** weitere Nachschlagedaten (z. B. Wasserkarte) ohne Netz lesbar wie heute schon die Objektpläne und die Gefahrstoffe; danach einzelne Eingaben, die ohne Netz gesammelt und später übertragen werden (z. B. Lagemeldungen). ([#14](https://github.com/roberteinsle/openwehr/issues/14))
 - **Anmeldung über einen Identity Provider** (OpenID Connect, z. B. Keycloak oder Authentik) als Zusatz zum Login-Link per E-Mail – für Wehren, die mehrere Anwendungen mit einer Benutzerverwaltung betreiben. ([#15](https://github.com/roberteinsle/openwehr/issues/15))
-- **Anwesenheit nach dem Übungsdienst** per Mail an die Wehrführung, z. B. zum Übertragen in die Verwaltungssoftware der Kommune. ([#16](https://github.com/roberteinsle/openwehr/issues/16))
 - **Screenshots** im README und auf der Projektseite, automatisch aus den Beispieldaten erzeugt. ([#19](https://github.com/roberteinsle/openwehr/issues/19))
 
 **Ideen-Parkplatz** (gute Idee, aber noch nicht entschieden):
