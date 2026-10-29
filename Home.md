@@ -1,6 +1,6 @@
 **openwehr** – openwehr ist eine Web-App für Freiwillige Feuerwehren: ein gemeinsamer Kern (Anmeldung, Kameraden, Startseite, Benachrichtigungen, Admin-Bereich) und Module, die jede Wehr einzeln einschaltet. Die Bedienung ist für das Handy gemacht, die Anmeldung läuft ohne Passwort über einen Link per E-Mail. Oberfläche und E-Mails sind deutsch.
 
-Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für Wehrführung, Admins, Rollenträger und Mitglieder. Stand: **V.0.9.6.1**. Die Grundlage ist die [README](https://github.com/roberteinsle/openwehr#readme) im Repository; bei Abweichungen gilt sie.
+Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für Wehrführung, Admins, Rollenträger und Mitglieder. Stand: **V.0.9.6.4**. Die Grundlage ist die [README](https://github.com/roberteinsle/openwehr#readme) im Repository; bei Abweichungen gilt sie.
 
 ## Einstieg
 - [[Installation]] – Server, Coolify, Datenbank, erste Schritte, Updates und Sicherungen
@@ -14,7 +14,7 @@ Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für 
 | Modul | Wofür | Rollen im Modul |
 |---|---|---|
 | [Fahrzeugbuchung](Fahrzeugbuchung) | Fahrzeuge (z. B. MTW, Anhänger) im gemeinsamen Kalender reservieren; bei Überschneidungen entscheidet ein Entscheider; Wachen-Monitor | Entscheider |
-| [Kleiderkammer](Kleiderkammer) | Ausgabe und Rücknahme der Bekleidung, Größen, Bestand, QR-Etiketten | Kleiderwart |
+| [Kleiderkammer](Kleiderkammer) | Lager mit Zugang (PSA einzeln mit Code, Massenartikel als Anzahl), Ausgabe und Rücknahme der Bekleidung, Größen, QR-Etiketten, Inventar mit Netto-/Bruttopreisen als PDF und Excel | Kleiderwart |
 | [Mängelmanagement](Mängelmanagement) | Mängel per QR-Code melden, bearbeiten und bis zur Erledigung verfolgen | Verantwortlicher |
 | [Schichtplan](Schichtplan) | Arbeitsdienste, Feste und Stände: Schichten gerecht verteilen oder Mitglieder selbst eintragen lassen (mit Genehmigung, Zielgruppe und Erinnerung) | Schichtplaner |
 | [Mitteilungen](Mitteilungen) | Nachrichten der Wehrführung an Abteilungen oder Funktionen, mit Anhängen und Lesebestätigung, wichtige ganz oben auf der Startseite | Redakteur |
