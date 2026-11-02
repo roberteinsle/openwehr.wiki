@@ -1,6 +1,6 @@
 **openwehr** – openwehr ist eine Web-App für Freiwillige Feuerwehren: ein gemeinsamer Kern (Anmeldung, Kameraden, Startseite, Benachrichtigungen, Admin-Bereich) und Module, die jede Wehr einzeln einschaltet. Die Bedienung ist für das Handy gemacht, die Anmeldung läuft ohne Passwort über einen Link per E-Mail. Oberfläche und E-Mails sind deutsch.
 
-Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für Wehrführung, Admins, Rollenträger und Mitglieder. Stand: **V.0.9.6.5**. Die Grundlage ist die [README](https://github.com/roberteinsle/openwehr#readme) im Repository; bei Abweichungen gilt sie.
+Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für Wehrführung, Admins, Rollenträger und Mitglieder. Stand: **V.0.9.6.5**. Die Grundlage ist das [Handbuch](https://github.com/roberteinsle/openwehr/blob/main/HANDBUCH.md) im Repository; bei Abweichungen gilt es.
 
 ## Einstieg
 - [[Installation]] – Server, Coolify, Datenbank, erste Schritte, Updates und Sicherungen
@@ -38,6 +38,6 @@ Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für 
 | [Personalverwaltung](Personalverwaltung) | Eigener Bereich für Personalverwalter (kein Admin nötig): Anschrift, Geburtsdatum, Mobilnummer zuschaltbar mit Selbstpflege, Diensthistorie, die sich selbst schreibt, mit Ereignissen und Nachweisen, anrechenbare Dienstzeit, Ehrungen nach Dienstjahren, Dienstausweis (auch digital), Änderungswünsche der Kameraden, Dienstbeteiligung; Zugriff je Abteilung | Personalverwalter |
 | [Schlüsselverwaltung](Schlüsselverwaltung) | Schlüssel, Transponder und Karten mit dem, was sie schließen (Ort, Fahrzeug, Objekt), Ausgabe mit unterschriebener Schlüsselquittung, Rückgabefristen, Verlust, QR-Etikett | Schlüsselwart |
 
-Jedes Modul ist nach der Installation **ausgeschaltet**. Ein Admin schaltet es unter Admin → Module ein und gibt es einzelnen Kameraden oder allen frei; die Rollen vergibt er dort ebenfalls. Admins dürfen in jedem Modul alles. Die Details zu Kern und Modulen stehen unten, die Einrichtung unter [Installation](Installation).
+Jedes Modul ist nach der Installation **ausgeschaltet**. Ein Admin schaltet es unter Admin → Module ein und gibt es einzelnen Kameraden oder allen frei; die Rollen vergibt er dort ebenfalls. Admins dürfen in jedem Modul alles. Die Details zu Kern und Modulen stehen unten, die Einrichtung unter [Installation](Installation). Dieses Handbuch ist die Grundlage des [Wikis](https://github.com/roberteinsle/openwehr/wiki); einen kurzen Überblick gibt die [README](https://github.com/roberteinsle/openwehr/blob/main/README.md).
 
 Weitere Infos: [[Über openwehr|Über-openwehr]] (Technik, Lizenz, Ideen) · [Releases](https://github.com/roberteinsle/openwehr/releases) · [www.openwehr.de](https://www.openwehr.de)
