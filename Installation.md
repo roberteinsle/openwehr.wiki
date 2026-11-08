@@ -42,6 +42,8 @@ Beim Anbieter der Domain (oder bei dem, der die Domain der Wehr verwaltet) zwei 
 
 Alternativ ein Platzhalter-Eintrag `*.ff-musterstadt.de`, dann sind alle Unterdomains sofort erreichbar. Bis die Einträge überall bekannt sind, kann es einige Minuten dauern; prüfen lässt sich das mit `ping openwehr.ff-musterstadt.de`.
 
+**Zweite Adresse und Cloudflare (optional).** Soll openwehr zusätzlich unter einer weiteren Adresse erreichbar sein (z. B. einer gemeinsamen Domain mehrerer Wehren), beide Adressen in Coolify unter **Domains** eintragen, die eigene Domain der Wehr als `APP_URL` und die weitere als `APP_ALIAS_URLS` (siehe [Konfiguration](Konfiguration)). Läuft der Server hinter **Cloudflare** und lässt die Firewall Port 80/443 nur noch für Cloudflare zu, ist eine Domain, die nicht im eigenen Cloudflare-Konto liegt, direkt nicht mehr erreichbar. Dann hilft **Cloudflare for SaaS** (SSL/TLS → Custom Hostnames, im Free-Plan 100 Domains inklusive): im eigenen Cloudflare-Konto einen Eintrag `fallback` (A/AAAA auf den Server, Proxy an) als **Fallback Origin** und einen Eintrag `kunden` (CNAME auf `fallback`, Proxy an) anlegen, die Domain der Wehr als **Custom Hostname** hinzufügen und bei der Wehr `openwehr.ff-musterstadt.de` als **CNAME** auf `kunden.<eigene Domain>` eintragen (statt des A-Eintrags). Cloudflare bestätigt die Domain und stellt das Zertifikat aus, sobald der CNAME ankommt; das kann je nach Gültigkeit des alten Eintrags bis zu einem Tag dauern. SSL-Modus in Cloudflare: „Full“.
+
 ## 4. Coolify installieren
 
 Coolify ist eine freie Oberfläche, mit der sich Apps und Datenbanken per Klick betreiben lassen; sie kümmert sich auch um die HTTPS-Zertifikate (Let's Encrypt).
