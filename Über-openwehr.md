@@ -2,11 +2,11 @@
 
 | Bereich    | Technologie                                          |
 |------------|------------------------------------------------------|
-| Backend    | PHP 8.4, Laravel 12, Livewire 4                      |
+| Backend    | PHP 8.5, Laravel 13, Livewire 4                      |
 | Admin      | Filament 5                                           |
 | Frontend   | Tailwind CSS 4, Alpine.js, FullCalendar 6, Vite      |
 | Datenbank  | PostgreSQL 18 (mit `btree_gist`-Extension)           |
-| Tests      | Pest 3                                               |
+| Tests      | Pest 4                                               |
 | Deployment | Docker (serversideup/php), GitHub Actions, Coolify   |
 
 ## Lizenz
