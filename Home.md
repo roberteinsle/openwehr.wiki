@@ -1,19 +1,19 @@
 **openwehr** – openwehr ist eine Web-App für Freiwillige Feuerwehren: ein gemeinsamer Kern (Anmeldung, Kameraden, Startseite, Benachrichtigungen, Admin-Bereich) und Module, die jede Wehr einzeln einschaltet. Die Bedienung ist für das Handy gemacht, die Anmeldung läuft ohne Passwort über einen Link per E-Mail. Oberfläche und E-Mails sind deutsch.
 
-Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für Wehrführung, Admins, Rollenträger und Mitglieder. Stand: **V.0.9.6.8**. Die Grundlage ist das [Handbuch](https://github.com/roberteinsle/openwehr/blob/main/HANDBUCH.md) im Repository; bei Abweichungen gilt es.
+Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für Wehrführung, Admins, Rollenträger und Mitglieder. Stand: **V.0.9.7.1**. Die Grundlage ist das [Handbuch](https://github.com/roberteinsle/openwehr/blob/main/HANDBUCH.md) im Repository; bei Abweichungen gilt es.
 
 ## Einstieg
 - [[Installation]] – Server, Coolify, Datenbank, erste Schritte, Updates und Sicherungen
 - [[Konfiguration]] – Umgebungsvariablen
 - [[Startseite und Navigation|Startseite-und-Navigation]] – Startseite, Glocke, Modulleiste, Personalakte
 - [[Anmeldung und Profil|Anmeldung-und-Profil]] – Login ohne Passwort, Profil, Feedback
-- [[Admin-Bereich]] – Kameraden, Abteilungen, Funktionen, Module, E-Mail-Texte, Logs
+- [[Admin-Bereich]] – Kameraden, Abteilungen, Funktionen, Module, Wachen-Monitor, E-Mail-Texte, Logs
 - [[Sicherheit]] – Updates, Prüfungen, Lücken melden
 
 ## Module im Überblick
 | Modul | Wofür | Rollen im Modul |
 |---|---|---|
-| [Fahrzeugbuchung](Fahrzeugbuchung) | Fahrzeuge (z. B. MTW, Anhänger) im gemeinsamen Kalender reservieren; bei Überschneidungen entscheidet ein Entscheider; Wachen-Monitor | Entscheider |
+| [Fahrzeugbuchung](Fahrzeugbuchung) | Fahrzeuge (z. B. MTW, Anhänger) im gemeinsamen Kalender reservieren; bei Überschneidungen entscheidet ein Entscheider; Fahrzeug-Monitor | Entscheider |
 | [Kleiderkammer](Kleiderkammer) | Lager mit Zugang (PSA einzeln mit Code, Massenartikel als Anzahl), Ausgabe und Rücknahme der Bekleidung, Größen, QR-Etiketten, Inventar mit Netto-/Bruttopreisen als PDF und Excel | Kleiderwart |
 | [Mängelmanagement](Mängelmanagement) | Mängel per QR-Code melden, bearbeiten und bis zur Erledigung verfolgen | Verantwortlicher |
 | [Schichtplan](Schichtplan) | Arbeitsdienste, Feste und Stände: Schichten gerecht verteilen oder Mitglieder selbst eintragen lassen (mit Genehmigung, Zielgruppe und Erinnerung) | Schichtplaner |

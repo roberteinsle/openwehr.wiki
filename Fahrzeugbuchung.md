@@ -61,12 +61,12 @@ Ist ein Fahrzeug bereits gebucht, kann man trotzdem eine **Entscheidung anfragen
 7. **Zurückziehen:** Wer die eigene offene Anfrage storniert, zieht sie zurück. Die Entscheider werden informiert.
 8. **Dokumentation:** Jede Entscheidung hat einen Verlauf mit Anfrage, Entscheidung, Änderungen und automatischen Reaktivierungen, jeweils mit Person, Zeitpunkt und Anmerkung. Unter „Entscheidungen“ stehen offene und erledigte Fälle.
 
-## Wachen-Monitor
+## Fahrzeug-Monitor
 
-Nur-Lese-Ansicht für den Bildschirm in der Wache im Stil von Divera. Sie aktualisiert sich jede Minute von selbst und lädt alle 6 Stunden komplett neu.
+Nur-Lese-Ansicht der Fahrzeugbuchung für den Bildschirm in der Wache im Stil von Divera (dieselbe Anzeige gibt es kleiner als Feld „Fahrzeugbelegung“ im [Wachen-Monitor](Admin-Bereich#wachen-monitor)). Sie aktualisiert sich jede Minute von selbst und lädt alle 6 Stunden komplett neu.
 
 - **Oben:** Uhr, Datum und Zähler für freie, bald belegte und belegte Fahrzeuge.
 - **Fahrzeugkacheln:** Grün heißt frei (mit nächster Buchung). Gelb heißt ab einer Uhrzeit innerhalb der nächsten 2 Stunden gebucht. Rot heißt unterwegs bis …, jeweils mit Zweck und Name.
 - **Liste:** die nächsten Buchungen der kommenden 7 Tage, offene Anfragen mit „Angefragt“ markiert.
 - **Datenschutz:** Namen werden verkürzt angezeigt („Hanna H.“). Es gibt keinerlei Bearbeitungsfunktionen, und die Seite ist keinem Benutzer zugeordnet.
-- **Zugriff:** Der Wachen-PC öffnet `/monitor/<DISPLAY_TOKEN>` ohne Login. Ohne oder mit falschem Schlüssel antwortet die Seite mit 404. Admins öffnen `/monitor` direkt. Den fertigen Link zeigt das Admin-Dashboard. Wird `DISPLAY_TOKEN` in Coolify geändert, ist der alte Link ungültig.
+- **Zugriff:** Der Wachen-PC öffnet `/fahrzeugbuchung/monitor/<DISPLAY_TOKEN>` ohne Login. Ohne oder mit falschem Schlüssel antwortet die Seite mit 404. Admins öffnen `/fahrzeugbuchung/monitor` direkt (Link „Fahrzeug-Monitor“ im Menü der Fahrzeugbuchung). Den fertigen Link zeigt die Übersicht der Fahrzeugbuchung im Admin-Bereich. Wird `DISPLAY_TOKEN` in Coolify geändert, ist der alte Link ungültig.
