@@ -45,21 +45,22 @@ Es gibt **einen** Admin-Bereich für alle. Was man darin sieht, hängt von der R
 
 ## Wachen-Monitor
 
-Ein Bildschirm in der Wache, z. B. neben den DIVERA-Monitoren: Er zeigt auf einen Blick, was in der Wehr ansteht. Nur zum Ansehen, ohne Anmeldung am Wachen-PC; er aktualisiert sich jede Minute von selbst und lädt alle 6 Stunden komplett neu.
+Ein Bildschirm in der Wache, z. B. neben den DIVERA-Monitoren: Er zeigt auf einen Blick, was in der Wehr ansteht. Nur zum Ansehen, ohne Anmeldung am Wachen-PC; er aktualisiert sich von selbst (einstellbar, Standard jede Minute) und lädt alle 6 Stunden komplett neu.
 
 - **Aufbau:** oben Logo, Wehrname, Uhrzeit und Datum, darunter **1, 2 oder 4 Felder** (bei 2 nebeneinander, bei 4 zwei mal zwei). Was in welchem Feld steht, legt der Admin fest.
 - **Einstellungen** (Admin → **Wachen-Monitor**, `/admin/wachen-monitor`, nur Admins):
   - **Link:** „Monitor öffnen“ für Admins und der fertige **Link für den Wachen-PC** (`/monitor/<DISPLAY_TOKEN>`). Ohne `DISPLAY_TOKEN` steht dort, wie man ihn setzt; bis dahin öffnen nur Admins den Monitor.
-  - **Aufteilung:** Anzahl Felder (1, 2 oder 4) und je Feld der **Inhalt** (oder „Leer“). Bei weniger Feldern bleibt die Wahl für die übrigen gespeichert. Der Bildschirm übernimmt Änderungen spätestens nach einer Minute.
+  - **Aufteilung:** Anzahl Felder (1, 2 oder 4) und je Feld der **Inhalt** (oder „Leer“). Bei weniger Feldern bleibt die Wahl für die übrigen gespeichert.
+  - **Aktualisieren:** wie oft der Bildschirm neue Inhalte holt – jede Minute (Standard), alle 3, 5, 15 oder 30 Minuten oder jede Stunde. Die Uhr läuft unabhängig davon jede Sekunde mit; unten rechts steht „Stand … · aktualisiert sich …“. Der Bildschirm übernimmt geänderte Einstellungen bei seiner nächsten Aktualisierung, also nach höchstens dem bisher eingestellten Abstand.
   - **Abteilungen in den Übersichten:** welche Abteilungen die Übersichten je Abteilung nebeneinander zeigen, z. B. Aktive, Jugendfeuerwehr und Musikzug. Leer heißt: alle Abteilungen, die etwas geplant haben. Nebeneinander passen bis zu drei, bei einem Feld vier.
-  - **Standard wiederherstellen** setzt die Aufteilung unten zurück.
+  - **Standard wiederherstellen** setzt die Aufteilung und das Aktualisieren (jede Minute) zurück.
 - **Standard:** 4 Felder – **Nächste Dienste je Abteilung**, **Fahrzeugbelegung**, **Mitteilungen** und **Nächste Termine**. Ist ein Modul aus, kommt ein anderer Inhalt (ohne Übungsdienstplaner: Termine je Abteilung) oder das Feld bleibt leer.
 - **Inhalte** (nur die eingeschalteter Module stehen zur Wahl; wird ein Modul später ausgeschaltet, bleibt sein Feld leer):
   - **Nächste Dienste je Abteilung** (Übungsdienstplaner): die kommenden Übungsdienste mit Datum, Uhrzeit, Thema und Ort, eine Spalte je Abteilung in ihrer Farbe. Dienste der ganzen Wehr stehen in jeder Spalte (mit „alle“); der Dienst von heute bleibt stehen, bis er vorbei ist. Verantwortliche werden nicht gezeigt. Eine Abteilung erscheint hier nur mit Diensten aus dem Übungsdienstplaner – plant z. B. der Musikzug seine Proben im Kalender, passt **Termine je Abteilung** besser.
   - **Termine je Abteilung** (Kalender): dasselbe für die Termine der nächsten 60 Tage, in den Farben der Terminarten.
   - **Nächste Termine** (Kalender): die nächsten Termine aller Abteilungen als Liste mit Art, Ort und Zielgruppe.
   - **Fahrzeugbelegung** (Fahrzeugbuchung): je Fahrzeug grün (frei), gelb (in den nächsten 2 Stunden gebucht) oder rot (unterwegs bis …), dazu die nächsten Buchungen.
-  - **Mitteilungen** (Mitteilungen): die aktuellen Mitteilungen **an alle**, wichtige zuerst und rot, mit dem Anfang des Textes. Mitteilungen nur für einzelne Abteilungen oder Funktionen erscheinen nicht.
+  - **Mitteilungen** (Mitteilungen): die aktuellen Mitteilungen, bei denen der Redakteur **„Auch auf dem Wachen-Monitor zeigen“** angehakt hat, wichtige zuerst und rot, mit dem Anfang des Textes. Das geht nur bei Mitteilungen **an alle**; Mitteilungen für einzelne Abteilungen oder Funktionen erscheinen nie.
   - Wie viele Einträge ein Feld zeigt, hängt von seiner Größe ab.
 - **Datenschutz:** Der Bildschirm hängt offen in der Wache. Er zeigt deshalb keine persönlichen Termine (Führerschein-, Fahrzeugfristen, Termine nur für einzelne Eingeladene), keine abgesagten oder externen, Namen nur verkürzt („Hanna H.“) und keine Bearbeitungsfunktionen; die Seite ist keinem Benutzer zugeordnet und wird nicht von Suchmaschinen erfasst.
 - **Zugriff:** Der Wachen-PC öffnet `/monitor/<DISPLAY_TOKEN>`. Ohne oder mit falschem Schlüssel antwortet die Seite mit 404, auch für angemeldete Kameraden; Admins öffnen `/monitor` direkt. Wird `DISPLAY_TOKEN` geändert, gilt der alte Link nicht mehr – das betrifft auch Fahrzeug- und Termin-Monitor.

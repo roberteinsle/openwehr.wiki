@@ -1,11 +1,11 @@
 **openwehr** – openwehr ist eine Web-App für Freiwillige Feuerwehren: ein gemeinsamer Kern (Anmeldung, Kameraden, Startseite, Benachrichtigungen, Admin-Bereich) und Module, die jede Wehr einzeln einschaltet. Die Bedienung ist für das Handy gemacht, die Anmeldung läuft ohne Passwort über einen Link per E-Mail. Oberfläche und E-Mails sind deutsch.
 
-Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für Wehrführung, Admins, Rollenträger und Mitglieder. Stand: **V.0.9.7.1**. Die Grundlage ist das [Handbuch](https://github.com/roberteinsle/openwehr/blob/main/HANDBUCH.md) im Repository; bei Abweichungen gilt es.
+Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für Wehrführung, Admins, Rollenträger und Mitglieder. Stand: **V.0.9.7.2**. Die Grundlage ist das [Handbuch](https://github.com/roberteinsle/openwehr/blob/main/HANDBUCH.md) im Repository; bei Abweichungen gilt es.
 
 ## Einstieg
 - [[Installation]] – Server, Coolify, Datenbank, erste Schritte, Updates und Sicherungen
 - [[Konfiguration]] – Umgebungsvariablen
-- [[Startseite und Navigation|Startseite-und-Navigation]] – Startseite, Glocke, Modulleiste, Personalakte
+- [[Startseite und Navigation|Startseite-und-Navigation]] – Startseite, Suche, Glocke, Modulleiste, Personalakte
 - [[Anmeldung und Profil|Anmeldung-und-Profil]] – Login ohne Passwort, Profil, Feedback
 - [[Admin-Bereich]] – Kameraden, Abteilungen, Funktionen, Module, Wachen-Monitor, E-Mail-Texte, Logs
 - [[Sicherheit]] – Updates, Prüfungen, Lücken melden
