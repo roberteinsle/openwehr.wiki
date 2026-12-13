@@ -2,6 +2,8 @@
 
 Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für Wehrführung, Admins, Rollenträger und Mitglieder. Stand: **V.0.9.12.1**. Die Grundlage ist das [Handbuch](https://github.com/roberteinsle/openwehr/blob/main/HANDBUCH.md) im Repository; bei Abweichungen gilt es.
 
+**Fragen, Ideen und Austausch:** im [Forum auf openwehr.de](https://www.openwehr.de/forum) – Antworten helfen auch anderen Wehren. Bestätigte Fehler bitte als [Issue](https://github.com/roberteinsle/openwehr/issues/new/choose).
+
 ## Einstieg
 - [[Installation]] – Server, Coolify, Datenbank, erste Schritte, Updates und Sicherungen
 - [[Konfiguration]] – Umgebungsvariablen

@@ -1,5 +1,7 @@
 **[[Startseite|Home]]**
 
+💬 **[Forum](https://www.openwehr.de/forum)** – Fragen & Ideen
+
 **Einstieg**
 - [[Installation]]
 - [[Konfiguration]]
