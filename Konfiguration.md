@@ -9,6 +9,7 @@ Alle Einstellungen laufen über Umgebungsvariablen (in Coolify unter **Environme
 | `ADMIN_EMAILS`           | Kommagetrennte Adressen, die beim Container-Start als Admin angelegt bzw. aktiviert werden |
 | `DISPLAY_TOKEN`          | Geheimer Schlüssel für den Wachen-Monitor (`/monitor/<Schlüssel>`), den Fahrzeug-Monitor (`/fahrzeugbuchung/monitor/<Schlüssel>`) und den Termin-Monitor (`/kalender/monitor/<Schlüssel>`) ohne Login. Leer bedeutet nur für Admins. |
 | `MAGIC_LINK_TTL_MINUTES` | Gültigkeit eines Login-Links in Minuten (Standard: 15)  |
+| `PASSKEYS_USER_HANDLE_SECRET` | Optional. Grundlage der anonymen Kennung, die ein Passkey für den Kameraden speichert (Standard: `APP_KEY`). Nur setzen – auf den alten `APP_KEY` –, falls `APP_KEY` je geändert werden muss; sonst passen die Passkeys nicht mehr. |
 | `SESSION_LIFETIME`       | Session-Dauer in Minuten (Standard: 90 Tage)            |
 | `LOG_CHANNEL`            | Im Docker-Image `stderr`, damit Fehler in den Container-Logs erscheinen |
 
