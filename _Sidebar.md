@@ -38,5 +38,6 @@
 - [[Schlüsselverwaltung|Schlüsselverwaltung]]
 - [[Anmeldungen & Einverständnisse|Anmeldungen-und-Einverständnisse]]
 - [[Aufgaben|Aufgaben]]
+- [[Warnungen|Warnungen]]
 
 - [[Über openwehr|Über-openwehr]]
