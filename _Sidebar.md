@@ -37,5 +37,6 @@
 - [[Personalverwaltung|Personalverwaltung]]
 - [[Schlüsselverwaltung|Schlüsselverwaltung]]
 - [[Anmeldungen & Einverständnisse|Anmeldungen-und-Einverständnisse]]
+- [[Aufgaben|Aufgaben]]
 
 - [[Über openwehr|Über-openwehr]]
