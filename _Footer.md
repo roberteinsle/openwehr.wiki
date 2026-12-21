@@ -1,1 +1,1 @@
-openwehr V.0.9.16 · freie Software unter der [AGPL-3.0](https://github.com/roberteinsle/openwehr/blob/main/LICENSE) · [www.openwehr.de](https://www.openwehr.de) · Fragen und Ideen: [Forum](https://www.openwehr.de/forum) · Fehler: [Issues](https://github.com/roberteinsle/openwehr/issues)
+openwehr V.0.9.16.1 · freie Software unter der [AGPL-3.0](https://github.com/roberteinsle/openwehr/blob/main/LICENSE) · [www.openwehr.de](https://www.openwehr.de) · Fragen und Ideen: [Forum](https://www.openwehr.de/forum) · Fehler: [Issues](https://github.com/roberteinsle/openwehr/issues)
