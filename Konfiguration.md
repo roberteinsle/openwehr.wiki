@@ -30,6 +30,8 @@ Danach lässt sich jeder Name einzeln ändern, z. B. „Expositionen (Gefahrstof
 
 **Reservisten (Österreich):** Wer in Niederösterreich mit 65 in den Reservestand wechselt, gehört bei openwehr einfach in eine eigene Abteilung (bzw. ein eigenes Sachgebiet) mit dem Namen „Reservisten“ – wie die Reserve- oder Ehrenabteilung in Deutschland. Die Namen der Abteilungen legt jede Wehr selbst an (Kameraden → Abteilungen), deshalb braucht es dafür keinen eigenen Begriff. Den Wechsel mit 65 trägt der Admin von Hand ein (Kamerad bearbeiten → Abteilungen); openwehr verschiebt niemanden automatisch.
 
+**Dienstgrade (Österreich):** Sie hängen nicht an der Vorlage, sondern am Bundesland: Admin → Einstellungen → Bundesland und Dienstgrade → „Österreich: …“.
+
 **Uniformen (Österreich):** Die drei Kategorien Ausgangsuniform, Dienstuniform und Einsatzuniform braucht es nicht als Begriff: Sie sind Einträge der gemeinsamen Liste **Kleidung**, die jede Wehr selbst pflegt (z. B. im Kalender unter Orte & Kleidung). Einmal angelegt, stehen sie bei jedem Termin und Übungsdienst zur Auswahl.
 
 ## E-Mail-Versand
