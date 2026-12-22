@@ -38,4 +38,4 @@ Hat deine Wehr das Modul **Warnungen** eingeschaltet, kommen amtliche Warnungen 
 
 ## Für Admins: Aushang und Erinnerung
 
-Unter **Admin → Kameraden → Push** steht der Knopf **„Aushang drucken“**: ein A4-Blatt für die Wache mit QR-Code auf die Anmeldeseite eurer Installation und den Schritten für iPhone und Android. Auf derselben Seite siehst du, wer noch kein Gerät mit Push hat, und kannst diese Kameraden per Mail erinnern (siehe [Push-Erreichbarkeit](Admin-Bereich)). Wer per **Einladung** startet, findet die Schritte außerdem auf der Seite „Willkommen“ nach der ersten Anmeldung.
+Unter **Admin → Kameraden → Push** steht der Knopf **„Aushang drucken“**: ein A4-Blatt für die Wache mit QR-Code auf die Anmeldeseite eurer Installation und den Schritten für iPhone und Android. Auf derselben Seite siehst du, wer noch kein Gerät mit Push hat, und kannst diese Kameraden per Mail erinnern (siehe [Push-Erreichbarkeit](Admin-Bereich)). Für die Jugendfeuerwehr gibt es Blätter mit eigenem QR-Code je Kind und für die Eltern: [Zugang Jugend](Admin-Bereich). Wer per **Einladung** startet, findet die Schritte außerdem auf der Seite „Willkommen“ nach der ersten Anmeldung.
