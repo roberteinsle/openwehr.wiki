@@ -4,6 +4,7 @@ Alle Einstellungen laufen über Umgebungsvariablen (in Coolify unter **Environme
 |--------------------------|---------------------------------------------------------|
 | `APP_URL`                | Öffentliche URL. Alle Links in Mails (Login, Einladung) werden daraus gebaut, nie aus dem Host der Anfrage. Mit `https://` sind die Session-Cookies automatisch `Secure`. |
 | `APP_ALIAS_URLS`         | Weitere Adressen derselben Installation, kommagetrennt (z. B. `https://musterstadt.beispiel-hosting.de` neben der eigenen Domain der Wehr in `APP_URL`). Seitenaufrufe dort werden dauerhaft (301) auf denselben Pfad unter `APP_URL` umgeleitet, damit Anmeldung, Push und die App auf dem Startbildschirm an einer Adresse hängen; Webhooks und andere POST-Anfragen werden nicht umgeleitet. Jede Adresse muss in Coolify zusätzlich unter **Domains** stehen. |
+| `TRUST_CLOUDFLARE`       | Nur mit einem **Cloudflare Tunnel** auf `true` (Standard `false`): openwehr übernimmt die Adresse des Besuchers dann auch, wenn der Reverse Proxy den Tunnel nur unter einer privaten Adresse sieht. Läuft Cloudflare als normaler Proxy vor dem Server, erkennt openwehr das selbst. Nur setzen, wenn der Server ausschließlich über den Tunnel erreichbar ist. |
 | `DB_*`                   | Zugangsdaten für PostgreSQL                             |
 | `MAIL_*`                 | SMTP-Server für alle Mails. Für Port 465 gilt `MAIL_SCHEME=smtps`. |
 | `ADMIN_EMAILS`           | Kommagetrennte Adressen, die beim Container-Start als Admin angelegt bzw. aktiviert werden |
