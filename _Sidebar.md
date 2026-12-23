@@ -5,6 +5,7 @@
 **Einstieg**
 - [[Installation]]
 - [[Konfiguration]]
+- [[Karten einrichten|Karten-einrichten]]
 - [[Erste Schritte auf dem Handy|Erste-Schritte-auf-dem-Handy]]
 - [[Startseite und Navigation|Startseite-und-Navigation]]
 - [[Anmeldung und Profil|Anmeldung-und-Profil]]

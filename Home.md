@@ -7,6 +7,7 @@ Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für 
 ## Einstieg
 - [[Installation]] – Server, Coolify, Datenbank, erste Schritte, Updates und Sicherungen
 - [[Konfiguration]] – Umgebungsvariablen
+- [[Karten einrichten|Karten-einrichten]] – Hydranten, Objekte und Alarmkarte ohne Schlüssel, Google freiwillig
 - [[Erste Schritte auf dem Handy|Erste-Schritte-auf-dem-Handy]] – für Kameraden: App aufs Handy, anmelden, Passkey, Push
 - [[Startseite und Navigation|Startseite-und-Navigation]] – Startseite, Suche, Glocke, Modulleiste, Personalakte
 - [[Anmeldung und Profil|Anmeldung-und-Profil]] – Login ohne Passwort, Profil, Feedback
