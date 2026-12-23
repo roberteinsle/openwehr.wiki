@@ -29,6 +29,8 @@ Entscheider und Administratoren werden im Admin-Bereich pro Benutzer per Häkche
 4. **Admins** wählen im Feld „Gebucht für“ per Suche (Name oder E-Mail) eine andere Person als Besitzer. Beim Bearbeiten lässt sich der Besitzer so auch tauschen.
 5. **Meine Buchungen** zeigt die eigenen Buchungen, aufgeteilt in „Kommend“, „Vergangen“ und „Storniert“, jeweils mit Bearbeiten und Stornieren.
 
+**Eingaben gehen nicht verloren:** Das Buchungsformular und die Fenster mit Buchung oder Tagesliste schließen sich mit dem X, der Escape-Taste oder einem Tipp daneben. Ist im Formular schon etwas eingetragen oder eine angefangene Nachricht noch nicht gesendet, fragt openwehr vorher „Eingaben verwerfen?“.
+
 Mitglieder bearbeiten und stornieren nur ihre eigenen Buchungen, und nur solange sie noch nicht begonnen haben. Vergangene Buchungen ändern oder löschen nur Admins.
 
 **Änderungen durch andere:** Bucht ein Admin für jemanden, ändert, storniert oder beendet ein Admin oder Entscheider eine fremde Buchung (auch im Admin-Bereich), bekommt der Besitzer eine Mail und den Eintrag in der Glocke – mit dem neuen und bei Änderungen dem bisherigen Stand. Eigene Änderungen lösen nichts aus.
