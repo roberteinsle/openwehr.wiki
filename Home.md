@@ -12,6 +12,7 @@ Dieses Wiki beschreibt, was openwehr kann und wie es eingerichtet wird – für 
 - [[Startseite und Navigation|Startseite-und-Navigation]] – Startseite, Suche, Glocke, Modulleiste, Personalakte
 - [[Anmeldung und Profil|Anmeldung-und-Profil]] – Login ohne Passwort, Profil, Feedback
 - [[Admin-Bereich]] – Kameraden, Abteilungen, Funktionen, Module, Wachen-Monitor, E-Mail-Texte, Logs
+- [[Datenschutz für Betreiber|Datenschutz-für-Betreiber]] – Pflichten der Wehr, Kinder und Jugendliche, Vorlage für die Datenschutzhinweise
 - [[Sicherheit]] – Updates, Prüfungen, Lücken melden
 
 ## Module im Überblick

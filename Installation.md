@@ -147,8 +147,9 @@ Jetzt **Deploy** klicken. Coolify lädt das Image, die App legt beim ersten Star
 2. Oben rechts **Admin** → **Einstellungen**: Name und Kurzname der Wehr, Mail-Signatur und **Logo** hochladen.
 3. **Kameraden** anlegen (oder per Import), dazu **Abteilungen** und **Funktionen**. Wer die Funktion „Vorstand“ (oder eine Unterfunktion davon) hat, gehört zum Vorstand.
 4. **Module:** die gewünschten Module einschalten und über „x Kameraden“ freigeben oder „Neue Kameraden automatisch freischalten“ aktivieren. Rollen (z. B. Entscheider, Kassenwart) dort vergeben.
-5. Im **Admin-Dashboard** unter „Verbindungen“ prüfen, ob der Mailversand funktioniert.
-6. Den Kameraden die Adresse schicken. Sie melden sich selbst mit ihrer E-Mail-Adresse an.
+5. **Impressum und Datenschutz** unter Admin → Einstellungen verlinken, siehe [Datenschutz für Betreiber](Datenschutz-für-Betreiber).
+6. Im **Admin-Dashboard** unter „Verbindungen“ prüfen, ob der Mailversand funktioniert.
+7. Den Kameraden die Adresse schicken. Sie melden sich selbst mit ihrer E-Mail-Adresse an.
 
 Die Liste **Einrichtung** oben im Admin-Dashboard zeigt, welche dieser Schritte noch fehlen, und hakt sie selbst ab.
 
