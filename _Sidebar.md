@@ -9,6 +9,7 @@
 - [[Erste Schritte auf dem Handy|Erste-Schritte-auf-dem-Handy]]
 - [[Startseite und Navigation|Startseite-und-Navigation]]
 - [[Anmeldung und Profil|Anmeldung-und-Profil]]
+- [[Bestand]]
 - [[Admin-Bereich]]
 - [[Sicherheit]]
 
@@ -22,7 +23,6 @@
 - [[Übungsdienstplaner|Übungsdienstplaner]]
 - [[Einsatzbericht|Einsatzbericht]]
 - [[Kalender & Termine|Kalender-und-Termine]]
-- [[Bestand|Bestand]]
 - [[Ausrüstungsverwaltung|Ausrüstungsverwaltung]]
 - [[Budget & Finanzen|Budget-und-Finanzen]]
 - [[Verbandbuch & Vorfälle|Verbandbuch-und-Vorfälle]]
